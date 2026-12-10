@@ -12,11 +12,12 @@ tags:
   - Publishing & Celebrity · Crime Fiction
 
 links:
+  buy: https://www.amazon.co.uk/Deathly-Silence-Christina-Koning/dp/1068703857/
   sample: /assets/pdfs/ADS-sample.pdf
 
 meta:
   - label: Availability
-    value: Forthcoming
+    value: Published
   - label: Setting
     value: London
   - label: Year
@@ -34,3 +35,5 @@ The resulting investigation is also a comedy of literary manners. Koning moves t
 Beneath the comedy lies a darker question about what happens to those who spend years waiting to be admitted to a world that scarcely notices them.
 
 _A Deathly Silence_ is both a neatly constructed police procedural and a satire on the business of books.
+
+[Christina Koning on writing _A Deathly Silence_ (Crime Time)](https://www.crimetime.co.uk/writing-a-deathly-silence-christina-koning-talks-to-crime-time/)

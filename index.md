@@ -24,12 +24,16 @@ description: Arbuthnot Books — fiction and ideas.
       A Deathly Silence is a dryly funny police procedural about books, ambition, rejection and the people who decide which stories get heard.
     </p>
 
-    <p class="fine">Forthcoming</p>
+    <p class="fine">Published</p>
 
     <p class="links">
+      <a class="btn" href="https://www.amazon.co.uk/Deathly-Silence-Christina-Koning/dp/1068703857/" target="_blank" rel="noopener">Buy on Amazon UK</a>
       <a class="btn" href="{{ '/assets/pdfs/ADS-sample.pdf' | relative_url }}" target="_blank" rel="noopener">
         Read a sample (PDF)
       </a>
+    </p>
+    <p class="fine">
+      <a href="https://www.crimetime.co.uk/writing-a-deathly-silence-christina-koning-talks-to-crime-time/">Christina Koning on writing <em>A Deathly Silence</em> (Crime Time)</a>
     </p>
   </article>
 
